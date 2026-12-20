@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+config/
+data/
+outputs/
+_kurulum/
+trendyol-browser/
+*.log
+*.key
+*.pem
+*.xlsx
+*.zip
