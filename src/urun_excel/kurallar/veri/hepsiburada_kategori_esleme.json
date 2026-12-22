@@ -1,0 +1,18 @@
+{
+ "_not": "MASTER 'Hepsiburada' sayfası Kategori adı -> şablon slug (dosya gövdesi). Yalnız kendiliğinden (sayfa adı _sq eşitliği ile) çözülemeyenler; canlı HB 'En Alt Kategori' kaydıyla doğrulandı (16.07.2026 dökümü).",
+ "master_kategori": {
+  "Asma Kilit": "Asma-Kilitler",
+  "Maket Bıçak": "Maket-Bicagi",
+  "Su Motoru ve Pompalar": "Su-Motorlari-ve-Pompalar",
+  "Makineler": "-Mandrenler"
+ },
+ "canli_kategori": {},
+ "sablonsuz": {
+  "Maskeleme Bantları": "şablon yok (4 ürün); en yakın Yapistirici-ve-Bantlar ama otomatik eşlenmez - kullanıcı karar verir",
+  "Hortumlar": "şablon yok (1 ürün)",
+  "Çekmece Rayları": "canlıda var, şablon yok (4 ürün)",
+  "Takım Tezgah ve Panoları": "canlıda var, şablon yok (2 ürün)",
+  "Avadanlık": "canlıda var, şablon yok (1 ürün)"
+ },
+ "makineler_not": "MASTER 'Makineler' (9 ürün): canlıda 8'i 'Matkap Aparatları / Mandrenler' altında -> -Mandrenler (bulanık eşleme skoru 73.7 tesadüf değil, canlı kanıtlı)"
+}

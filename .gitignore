@@ -13,3 +13,13 @@ trendyol-browser/
 *.pem
 *.xlsx
 *.zip
+profiles/
+*.cred
+*.sqlite*
+*.db
+*.pfx
+*.csv
+*.pdf
+*.xls
+*.xlsm
+.pytest_cache/

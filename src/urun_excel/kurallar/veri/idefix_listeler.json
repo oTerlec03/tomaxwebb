@@ -1,0 +1,1295 @@
+{
+ "_meta": {
+  "uretim": "15.10.2026",
+  "kaynak": "fren-balata-bakim-urunleri-19280-20260918225107.xlsx / Menşei sayfası (Ülke Id | Ülke Adı)"
+ },
+ "mensei": [
+  [
+   "178",
+   "Abd Minor Outlying Adaları"
+  ],
+  [
+   "243",
+   "Abd Virjin Adaları"
+  ],
+  [
+   "3",
+   "Afganistan"
+  ],
+  [
+   "60",
+   "Almanya"
+  ],
+  [
+   "236",
+   "Amerika Birleşik Devletleri"
+  ],
+  [
+   "180",
+   "Amerikan Okyanusyası"
+  ],
+  [
+   "12",
+   "Amerika Samoası"
+  ],
+  [
+   "1",
+   "Andorra"
+  ],
+  [
+   "9",
+   "Angola"
+  ],
+  [
+   "5",
+   "Anguılla"
+  ],
+  [
+   "10",
+   "Antartika"
+  ],
+  [
+   "4",
+   "Antıgua Ve Bermuda"
+  ],
+  [
+   "11",
+   "Arjantin"
+  ],
+  [
+   "6",
+   "Arnavutluk"
+  ],
+  [
+   "15",
+   "Aruba"
+  ],
+  [
+   "14",
+   "Avustralya"
+  ],
+  [
+   "235",
+   "Avustralya Okyanusu"
+  ],
+  [
+   "13",
+   "Avusturya"
+  ],
+  [
+   "16",
+   "Azerbaycan  Nahçıvan"
+  ],
+  [
+   "32",
+   "Bahamalar"
+  ],
+  [
+   "25",
+   "Bahreyn"
+  ],
+  [
+   "21",
+   "Bangladeş"
+  ],
+  [
+   "20",
+   "Barbados"
+  ],
+  [
+   "22",
+   "Belçika"
+  ],
+  [
+   "37",
+   "Belize"
+  ],
+  [
+   "27",
+   "Benin"
+  ],
+  [
+   "28",
+   "Bermuda"
+  ],
+  [
+   "36",
+   "Beyaz Rusya"
+  ],
+  [
+   "33",
+   "Bhutan"
+  ],
+  [
+   "17",
+   "Bilinemeyen Ülke Ve Topraklar"
+  ],
+  [
+   "2",
+   "Birleşik Arap Emirlikleri"
+  ],
+  [
+   "179",
+   "Birleşik Devletler Minor Outlyıng Adaları"
+  ],
+  [
+   "19",
+   "Bismark Archipelago"
+  ],
+  [
+   "30",
+   "Bolivya"
+  ],
+  [
+   "18",
+   "Bosna Hersek"
+  ],
+  [
+   "35",
+   "Bostvana"
+  ],
+  [
+   "34",
+   "Bouvet Adası"
+  ],
+  [
+   "31",
+   "Brezilya"
+  ],
+  [
+   "29",
+   "Brunei"
+  ],
+  [
+   "24",
+   "Bulgaristan"
+  ],
+  [
+   "23",
+   "Burkina Faso"
+  ],
+  [
+   "150",
+   "Burma"
+  ],
+  [
+   "26",
+   "Burundi"
+  ],
+  [
+   "54",
+   "Cape Verde"
+  ],
+  [
+   "129",
+   "Cayman Adaları"
+  ],
+  [
+   "87",
+   "Cebeli Tarık"
+  ],
+  [
+   "66",
+   "Cezayir"
+  ],
+  [
+   "55",
+   "Chrıstmas Adaları"
+  ],
+  [
+   "61",
+   "Cibuti"
+  ],
+  [
+   "45",
+   "Cocos Adaları"
+  ],
+  [
+   "46",
+   "Cook Adaları"
+  ],
+  [
+   "219",
+   "Çad"
+  ],
+  [
+   "39",
+   "Çeçen Cumhuriyeti"
+  ],
+  [
+   "57",
+   "Çek Cumhuriyeti"
+  ],
+  [
+   "49",
+   "Çin Halk Cumhuriyeti"
+  ],
+  [
+   "59",
+   "Dağıstan Cumhuriyeti"
+  ],
+  [
+   "62",
+   "Danimarka"
+  ],
+  [
+   "65",
+   "Doğu Timor"
+  ],
+  [
+   "63",
+   "Dominika"
+  ],
+  [
+   "64",
+   "Dominik Cumhuriyeti"
+  ],
+  [
+   "58",
+   "Dubai"
+  ],
+  [
+   "67",
+   "Ekvator"
+  ],
+  [
+   "92",
+   "Ekvator Ginesi"
+  ],
+  [
+   "216",
+   "El Salvador"
+  ],
+  [
+   "105",
+   "Endonezya"
+  ],
+  [
+   "70",
+   "Eritre"
+  ],
+  [
+   "7",
+   "Ermenistan"
+  ],
+  [
+   "68",
+   "Estonya"
+  ],
+  [
+   "72",
+   "Etiyopya"
+  ],
+  [
+   "75",
+   "Falkland Adaları"
+  ],
+  [
+   "77",
+   "Faroe Adaları"
+  ],
+  [
+   "142",
+   "Fas"
+  ],
+  [
+   "74",
+   "Fiji"
+  ],
+  [
+   "44",
+   "Fildişi Sahili"
+  ],
+  [
+   "186",
+   "Filipinler"
+  ],
+  [
+   "73",
+   "Finlandiya"
+  ],
+  [
+   "78",
+   "Fransa"
+  ],
+  [
+   "83",
+   "Fransız Guyanası"
+  ],
+  [
+   "184",
+   "Fransız Polinezyası"
+  ],
+  [
+   "79",
+   "Gabon"
+  ],
+  [
+   "89",
+   "Gambiya"
+  ],
+  [
+   "86",
+   "Gana"
+  ],
+  [
+   "90",
+   "Gine"
+  ],
+  [
+   "96",
+   "Gine Bissau"
+  ],
+  [
+   "81",
+   "Grenada"
+  ],
+  [
+   "88",
+   "Grönland"
+  ],
+  [
+   "91",
+   "Guadelup"
+  ],
+  [
+   "95",
+   "Guam"
+  ],
+  [
+   "94",
+   "Guatemala"
+  ],
+  [
+   "97",
+   "Guyana"
+  ],
+  [
+   "253",
+   "Güney Afrika Cumhuriyeti"
+  ],
+  [
+   "84",
+   "Güney Fransız Toprakları"
+  ],
+  [
+   "85",
+   "Güney Georgıa Ve Güney Sandwıch Adaları"
+  ],
+  [
+   "127",
+   "Güney Kore Cumhuriyeti"
+  ],
+  [
+   "82",
+   "Gürcistan"
+  ],
+  [
+   "103",
+   "Haiti"
+  ],
+  [
+   "98",
+   "Heard Adaları Ve Mc Donald Adaları"
+  ],
+  [
+   "102",
+   "Hırvatistan"
+  ],
+  [
+   "108",
+   "Hindistan"
+  ],
+  [
+   "171",
+   "Hollanda"
+  ],
+  [
+   "8",
+   "Hollanda Antilleri"
+  ],
+  [
+   "101",
+   "Honduras"
+  ],
+  [
+   "100",
+   "Hong Kong"
+  ],
+  [
+   "110",
+   "Irak"
+  ],
+  [
+   "109",
+   "İngiliz Hint Oky.Toprakları"
+  ],
+  [
+   "242",
+   "İngiliz Virjin Adaları"
+  ],
+  [
+   "80",
+   "İngiltere"
+  ],
+  [
+   "111",
+   "İran"
+  ],
+  [
+   "106",
+   "İrlanda"
+  ],
+  [
+   "71",
+   "İspanya"
+  ],
+  [
+   "107",
+   "İsrail"
+  ],
+  [
+   "205",
+   "İsveç"
+  ],
+  [
+   "43",
+   "İsviçre"
+  ],
+  [
+   "191",
+   "İşgal Altındaki Filistin Toprağı"
+  ],
+  [
+   "113",
+   "İtalya"
+  ],
+  [
+   "112",
+   "İzlanda"
+  ],
+  [
+   "114",
+   "Jamaika"
+  ],
+  [
+   "116",
+   "Japonya"
+  ],
+  [
+   "121",
+   "Kamboçya"
+  ],
+  [
+   "48",
+   "Kamerun"
+  ],
+  [
+   "38",
+   "Kanada"
+  ],
+  [
+   "161",
+   "Karadağ"
+  ],
+  [
+   "195",
+   "Katar"
+  ],
+  [
+   "130",
+   "Kazakistan"
+  ],
+  [
+   "119",
+   "Kenya"
+  ],
+  [
+   "56",
+   "Kıbrıs Rum Kesimi"
+  ],
+  [
+   "120",
+   "Kırgızistan"
+  ],
+  [
+   "122",
+   "Kiribati"
+  ],
+  [
+   "50",
+   "Kolombiya"
+  ],
+  [
+   "124",
+   "Komoro Adaları"
+  ],
+  [
+   "42",
+   "Kongo"
+  ],
+  [
+   "117",
+   "Kosova"
+  ],
+  [
+   "51",
+   "Kosta Rika"
+  ],
+  [
+   "118",
+   "Kutup Bölgeleri"
+  ],
+  [
+   "128",
+   "Kuveyt"
+  ],
+  [
+   "123",
+   "Kuzey Kıbrıs Türk Cumhuriyeti"
+  ],
+  [
+   "126",
+   "Kuzey Kore Demokratik Halk Cum."
+  ],
+  [
+   "154",
+   "Kuzey Mariana Adaları"
+  ],
+  [
+   "53",
+   "Küba"
+  ],
+  [
+   "131",
+   "Laos"
+  ],
+  [
+   "137",
+   "Lesotho"
+  ],
+  [
+   "140",
+   "Letonya"
+  ],
+  [
+   "136",
+   "Liberya"
+  ],
+  [
+   "141",
+   "Libya"
+  ],
+  [
+   "134",
+   "Lihteştayn"
+  ],
+  [
+   "138",
+   "Litvanya"
+  ],
+  [
+   "132",
+   "Lübnan"
+  ],
+  [
+   "139",
+   "Lüksemburg"
+  ],
+  [
+   "104",
+   "Macaristan"
+  ],
+  [
+   "145",
+   "Madagaskar"
+  ],
+  [
+   "153",
+   "Makao"
+  ],
+  [
+   "148",
+   "Makedonya"
+  ],
+  [
+   "147",
+   "Malavi"
+  ],
+  [
+   "160",
+   "Maldiv Adaları"
+  ],
+  [
+   "163",
+   "Malezya"
+  ],
+  [
+   "149",
+   "Mali"
+  ],
+  [
+   "158",
+   "Malta"
+  ],
+  [
+   "146",
+   "Marshall Adaları"
+  ],
+  [
+   "155",
+   "Martinik"
+  ],
+  [
+   "159",
+   "Mauritius"
+  ],
+  [
+   "251",
+   "Mayotte"
+  ],
+  [
+   "162",
+   "Meksika"
+  ],
+  [
+   "52",
+   "Melilla"
+  ],
+  [
+   "69",
+   "Mısır"
+  ],
+  [
+   "76",
+   "Mikronezya"
+  ],
+  [
+   "152",
+   "Moğolistan"
+  ],
+  [
+   "144",
+   "Moldova"
+  ],
+  [
+   "143",
+   "Monaka"
+  ],
+  [
+   "157",
+   "Montserrat"
+  ],
+  [
+   "156",
+   "Moritanya"
+  ],
+  [
+   "164",
+   "Mozambik"
+  ],
+  [
+   "151",
+   "Myanmar"
+  ],
+  [
+   "165",
+   "Namibya"
+  ],
+  [
+   "174",
+   "Nauru"
+  ],
+  [
+   "173",
+   "Nepal"
+  ],
+  [
+   "167",
+   "Nijer"
+  ],
+  [
+   "169",
+   "Nijerya"
+  ],
+  [
+   "170",
+   "Nikaragua"
+  ],
+  [
+   "175",
+   "Niue"
+  ],
+  [
+   "168",
+   "Norfolk Adası"
+  ],
+  [
+   "172",
+   "Norveç"
+  ],
+  [
+   "41",
+   "Orta Afrika Cumhuriyeti"
+  ],
+  [
+   "238",
+   "Özbekistan"
+  ],
+  [
+   "187",
+   "Pakistan"
+  ],
+  [
+   "193",
+   "Palau"
+  ],
+  [
+   "182",
+   "Panama"
+  ],
+  [
+   "185",
+   "Papua Yeni Gine"
+  ],
+  [
+   "194",
+   "Paraguay"
+  ],
+  [
+   "183",
+   "Peru"
+  ],
+  [
+   "190",
+   "Pitcairn"
+  ],
+  [
+   "188",
+   "Polonya"
+  ],
+  [
+   "192",
+   "Portekiz"
+  ],
+  [
+   "196",
+   "Reunion"
+  ],
+  [
+   "197",
+   "Romanya"
+  ],
+  [
+   "200",
+   "Ruanda"
+  ],
+  [
+   "199",
+   "Rusya Federasyonu"
+  ],
+  [
+   "248",
+   "Samoa"
+  ],
+  [
+   "210",
+   "San Marino"
+  ],
+  [
+   "215",
+   "Sao Tome And Prıncıpe"
+  ],
+  [
+   "211",
+   "Senegal"
+  ],
+  [
+   "213",
+   "Septe"
+  ],
+  [
+   "202",
+   "Seyşel Adaları Ve Bağlantıları"
+  ],
+  [
+   "209",
+   "Sıerra Leone"
+  ],
+  [
+   "198",
+   "Sırbistan"
+  ],
+  [
+   "206",
+   "Singapur"
+  ],
+  [
+   "208",
+   "Slovakya"
+  ],
+  [
+   "207",
+   "Slovenya"
+  ],
+  [
+   "203",
+   "Solomon Adaları"
+  ],
+  [
+   "212",
+   "Somali"
+  ],
+  [
+   "135",
+   "Sri Lanka"
+  ],
+  [
+   "99",
+   "St. Helena Ve Bağlantıları"
+  ],
+  [
+   "125",
+   "St.Kıtts Nevis"
+  ],
+  [
+   "133",
+   "St. Lucia"
+  ],
+  [
+   "189",
+   "St. Pierre Ve Miquelon"
+  ],
+  [
+   "240",
+   "St Vincent Ve Grenadinler"
+  ],
+  [
+   "204",
+   "Sudan"
+  ],
+  [
+   "214",
+   "Surinam"
+  ],
+  [
+   "217",
+   "Suriye"
+  ],
+  [
+   "201",
+   "Suudi Arabistan"
+  ],
+  [
+   "47",
+   "Şili"
+  ],
+  [
+   "222",
+   "Tacikistan"
+  ],
+  [
+   "232",
+   "Tanzanya"
+  ],
+  [
+   "228",
+   "Tataristan"
+  ],
+  [
+   "221",
+   "Tayland"
+  ],
+  [
+   "231",
+   "Tayvan"
+  ],
+  [
+   "220",
+   "Togo"
+  ],
+  [
+   "223",
+   "Tokelau"
+  ],
+  [
+   "226",
+   "Tonga"
+  ],
+  [
+   "229",
+   "Trinidad Ve Tobago"
+  ],
+  [
+   "225",
+   "Tunus"
+  ],
+  [
+   "218",
+   "Turks Ve Caicos Adası"
+  ],
+  [
+   "230",
+   "Tuvalu"
+  ],
+  [
+   "227",
+   "Türkiye"
+  ],
+  [
+   "224",
+   "Türkmenistan"
+  ],
+  [
+   "234",
+   "Uganda"
+  ],
+  [
+   "233",
+   "Ukrayna"
+  ],
+  [
+   "181",
+   "Umman"
+  ],
+  [
+   "237",
+   "Uruguay"
+  ],
+  [
+   "115",
+   "Ürdün"
+  ],
+  [
+   "246",
+   "Vanuatu"
+  ],
+  [
+   "239",
+   "Vatikan"
+  ],
+  [
+   "241",
+   "Venezuella"
+  ],
+  [
+   "245",
+   "Vietnam"
+  ],
+  [
+   "244",
+   "Virgin Adaları"
+  ],
+  [
+   "247",
+   "Wallis Ve Futuna Adaları"
+  ],
+  [
+   "250",
+   "Yakutistan"
+  ],
+  [
+   "249",
+   "Yemen"
+  ],
+  [
+   "166",
+   "Yeni Kalodenya Ve Bağlantıları"
+  ],
+  [
+   "176",
+   "Yeni Zelanda"
+  ],
+  [
+   "177",
+   "Yeni Zelanda Okyanusu"
+  ],
+  [
+   "252",
+   "Yugoslavya"
+  ],
+  [
+   "93",
+   "Yunanistan"
+  ],
+  [
+   "40",
+   "Zaire"
+  ],
+  [
+   "254",
+   "Zambia"
+  ],
+  [
+   "255",
+   "Zimbabve"
+  ]
+ ],
+ "mensei_adlari": [
+  "Abd Minor Outlying Adaları",
+  "Abd Virjin Adaları",
+  "Afganistan",
+  "Almanya",
+  "Amerika Birleşik Devletleri",
+  "Amerikan Okyanusyası",
+  "Amerika Samoası",
+  "Andorra",
+  "Angola",
+  "Anguılla",
+  "Antartika",
+  "Antıgua Ve Bermuda",
+  "Arjantin",
+  "Arnavutluk",
+  "Aruba",
+  "Avustralya",
+  "Avustralya Okyanusu",
+  "Avusturya",
+  "Azerbaycan  Nahçıvan",
+  "Bahamalar",
+  "Bahreyn",
+  "Bangladeş",
+  "Barbados",
+  "Belçika",
+  "Belize",
+  "Benin",
+  "Bermuda",
+  "Beyaz Rusya",
+  "Bhutan",
+  "Bilinemeyen Ülke Ve Topraklar",
+  "Birleşik Arap Emirlikleri",
+  "Birleşik Devletler Minor Outlyıng Adaları",
+  "Bismark Archipelago",
+  "Bolivya",
+  "Bosna Hersek",
+  "Bostvana",
+  "Bouvet Adası",
+  "Brezilya",
+  "Brunei",
+  "Bulgaristan",
+  "Burkina Faso",
+  "Burma",
+  "Burundi",
+  "Cape Verde",
+  "Cayman Adaları",
+  "Cebeli Tarık",
+  "Cezayir",
+  "Chrıstmas Adaları",
+  "Cibuti",
+  "Cocos Adaları",
+  "Cook Adaları",
+  "Çad",
+  "Çeçen Cumhuriyeti",
+  "Çek Cumhuriyeti",
+  "Çin Halk Cumhuriyeti",
+  "Dağıstan Cumhuriyeti",
+  "Danimarka",
+  "Doğu Timor",
+  "Dominika",
+  "Dominik Cumhuriyeti",
+  "Dubai",
+  "Ekvator",
+  "Ekvator Ginesi",
+  "El Salvador",
+  "Endonezya",
+  "Eritre",
+  "Ermenistan",
+  "Estonya",
+  "Etiyopya",
+  "Falkland Adaları",
+  "Faroe Adaları",
+  "Fas",
+  "Fiji",
+  "Fildişi Sahili",
+  "Filipinler",
+  "Finlandiya",
+  "Fransa",
+  "Fransız Guyanası",
+  "Fransız Polinezyası",
+  "Gabon",
+  "Gambiya",
+  "Gana",
+  "Gine",
+  "Gine Bissau",
+  "Grenada",
+  "Grönland",
+  "Guadelup",
+  "Guam",
+  "Guatemala",
+  "Guyana",
+  "Güney Afrika Cumhuriyeti",
+  "Güney Fransız Toprakları",
+  "Güney Georgıa Ve Güney Sandwıch Adaları",
+  "Güney Kore Cumhuriyeti",
+  "Gürcistan",
+  "Haiti",
+  "Heard Adaları Ve Mc Donald Adaları",
+  "Hırvatistan",
+  "Hindistan",
+  "Hollanda",
+  "Hollanda Antilleri",
+  "Honduras",
+  "Hong Kong",
+  "Irak",
+  "İngiliz Hint Oky.Toprakları",
+  "İngiliz Virjin Adaları",
+  "İngiltere",
+  "İran",
+  "İrlanda",
+  "İspanya",
+  "İsrail",
+  "İsveç",
+  "İsviçre",
+  "İşgal Altındaki Filistin Toprağı",
+  "İtalya",
+  "İzlanda",
+  "Jamaika",
+  "Japonya",
+  "Kamboçya",
+  "Kamerun",
+  "Kanada",
+  "Karadağ",
+  "Katar",
+  "Kazakistan",
+  "Kenya",
+  "Kıbrıs Rum Kesimi",
+  "Kırgızistan",
+  "Kiribati",
+  "Kolombiya",
+  "Komoro Adaları",
+  "Kongo",
+  "Kosova",
+  "Kosta Rika",
+  "Kutup Bölgeleri",
+  "Kuveyt",
+  "Kuzey Kıbrıs Türk Cumhuriyeti",
+  "Kuzey Kore Demokratik Halk Cum.",
+  "Kuzey Mariana Adaları",
+  "Küba",
+  "Laos",
+  "Lesotho",
+  "Letonya",
+  "Liberya",
+  "Libya",
+  "Lihteştayn",
+  "Litvanya",
+  "Lübnan",
+  "Lüksemburg",
+  "Macaristan",
+  "Madagaskar",
+  "Makao",
+  "Makedonya",
+  "Malavi",
+  "Maldiv Adaları",
+  "Malezya",
+  "Mali",
+  "Malta",
+  "Marshall Adaları",
+  "Martinik",
+  "Mauritius",
+  "Mayotte",
+  "Meksika",
+  "Melilla",
+  "Mısır",
+  "Mikronezya",
+  "Moğolistan",
+  "Moldova",
+  "Monaka",
+  "Montserrat",
+  "Moritanya",
+  "Mozambik",
+  "Myanmar",
+  "Namibya",
+  "Nauru",
+  "Nepal",
+  "Nijer",
+  "Nijerya",
+  "Nikaragua",
+  "Niue",
+  "Norfolk Adası",
+  "Norveç",
+  "Orta Afrika Cumhuriyeti",
+  "Özbekistan",
+  "Pakistan",
+  "Palau",
+  "Panama",
+  "Papua Yeni Gine",
+  "Paraguay",
+  "Peru",
+  "Pitcairn",
+  "Polonya",
+  "Portekiz",
+  "Reunion",
+  "Romanya",
+  "Ruanda",
+  "Rusya Federasyonu",
+  "Samoa",
+  "San Marino",
+  "Sao Tome And Prıncıpe",
+  "Senegal",
+  "Septe",
+  "Seyşel Adaları Ve Bağlantıları",
+  "Sıerra Leone",
+  "Sırbistan",
+  "Singapur",
+  "Slovakya",
+  "Slovenya",
+  "Solomon Adaları",
+  "Somali",
+  "Sri Lanka",
+  "St. Helena Ve Bağlantıları",
+  "St.Kıtts Nevis",
+  "St. Lucia",
+  "St. Pierre Ve Miquelon",
+  "St Vincent Ve Grenadinler",
+  "Sudan",
+  "Surinam",
+  "Suriye",
+  "Suudi Arabistan",
+  "Şili",
+  "Tacikistan",
+  "Tanzanya",
+  "Tataristan",
+  "Tayland",
+  "Tayvan",
+  "Togo",
+  "Tokelau",
+  "Tonga",
+  "Trinidad Ve Tobago",
+  "Tunus",
+  "Turks Ve Caicos Adası",
+  "Tuvalu",
+  "Türkiye",
+  "Türkmenistan",
+  "Uganda",
+  "Ukrayna",
+  "Umman",
+  "Uruguay",
+  "Ürdün",
+  "Vanuatu",
+  "Vatikan",
+  "Venezuella",
+  "Vietnam",
+  "Virgin Adaları",
+  "Wallis Ve Futuna Adaları",
+  "Yakutistan",
+  "Yemen",
+  "Yeni Kalodenya Ve Bağlantıları",
+  "Yeni Zelanda",
+  "Yeni Zelanda Okyanusu",
+  "Yugoslavya",
+  "Yunanistan",
+  "Zaire",
+  "Zambia",
+  "Zimbabve"
+ ],
+ "kdv": [
+  "0",
+  "1",
+  "10",
+  "20"
+ ],
+ "ce_uygunluk": [
+  "Ürün Görselinde Bulunuyor",
+  "Ürün Görselinde Bulunmuyor"
+ ]
+}

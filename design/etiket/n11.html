@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>N11 Kargo Etiketi</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: #fff; font-family: Arial, Helvetica, sans-serif; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @page { size: A4; margin: 0; }
+
+  .page {
+    position: relative; width: 210mm; height: 297mm; margin: 0 auto;
+    background: #fff;
+  }
+  #n11-logo {
+    position: absolute; left: 246.75pt; top: 24.75pt; width: 86.25pt; height: 28.5pt;
+    display: block; object-fit: contain;
+  }
+  .box {
+    position: absolute; left: 24pt; top: 58.5pt; width: 523.5pt; height: 390pt;
+    border: 1.5pt solid #000;
+  }
+  .sec { padding: 2.5pt 3pt 6pt; border-bottom: 0.75pt solid #000; }
+  .sec:last-child { border-bottom: 0; }
+  h2 { margin: 0 0 2pt; font-size: 12pt; font-weight: 700; }
+  .row { display: grid; grid-template-columns: 114pt 1fr; font-size: 12pt; line-height: 15pt; min-height: 15pt; }
+  .row .k { padding-left: 1.5pt; }
+  .row .v { min-width: 0; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; }
+  #n11-tarih { font-size: 12pt; font-weight: 400; }
+  .bold { font-weight: 700; }
+  .kampanya {
+    display: grid; grid-template-columns: 225pt 1fr; gap: 8pt; padding: 8pt 10pt 8pt 12pt; align-items: start;
+  }
+  #n11-barkod-alani { width: 225pt; height: 46pt; }
+
+  #n11-barkod-alani svg { width: 100%; height: 100%; display: block; }
+  #n11-barkod-alani img, #n11-barkod-alani canvas { max-width: 100%; max-height: 100%; display: block; }
+  .uyari { font-size: 12pt; font-weight: 700; line-height: 13.5pt; }
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <img id="n11-logo" alt="n11" src="data:image/png;base64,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">
+  <div class="box">
+    <div class="sec">
+      <div class="head">
+        <h2>Gönderici Bilgileri</h2>
+        <span id="n11-tarih"></span>
+      </div>
+      <div class="row"><span class="k">Şirket İsmi :</span><span class="v" id="n11-sirket"></span></div>
+      <div class="row"><span class="k">Şirket Tel:</span><span class="v" id="n11-tel"></span></div>
+    </div>
+    <div class="sec">
+      <h2>Alıcı Bilgileri</h2>
+      <div class="row"><span class="k">Ad/Soyad:</span><span class="v" id="n11-ad-soyad"></span></div>
+      <div class="row"><span class="k">Adres:</span><span class="v" id="n11-adres"></span></div>
+      <div class="row"><span class="k">Semt:</span><span class="v" id="n11-semt"></span></div>
+      <div class="row"><span class="k">Şehir:</span><span class="v" id="n11-sehir"></span></div>
+      <div class="row"><span class="k">Posta Kodu:</span><span class="v" id="n11-posta"></span></div>
+      <div class="row"><span class="k">Ev/Cep Telefonu:</span><span class="v" id="n11-telefon"></span></div>
+      <div class="row"><span class="k">Ödeme Tipi:</span><span class="v bold" id="n11-odeme-tipi"></span></div>
+    </div>
+    <div class="sec">
+      <h2>Sipariş Bilgileri</h2>
+      <div class="row"><span class="k">Sipariş Numarası:</span><span class="v" id="n11-siparis-no"></span></div>
+      <div class="row"><span class="k">Kargo Firması:</span><span class="v" id="n11-kargo-firma"></span></div>
+      <div class="row"><span class="k">Ödeme Tipi:</span><span class="v bold" id="n11-odeme-tipi-2"></span></div>
+    </div>
+    <div class="sec">
+      <h2>Ürün Listesi</h2>
+      <div class="row"><span class="k">Ürün Adı / Adet</span><span class="v" id="n11-urunler"></span></div>
+    </div>
+    <div class="kampanya">
+      <div>
+        <div>Kampanya Kodu : <span id="n11-kampanya-kodu"></span></div>
+        <div id="n11-barkod-alani"></div>
+      </div>
+      <div class="uyari">Kampanya kodunun hata vermesi durumunda<br>çıkış yapmayınız, gönderici firma ile irtibata<br>geçiniz.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Panel Injector",
+  "version": "1.0",
+  "description": "Aktif sekmeye CDP erişimi sağlar, yerel relay sunucusuna bağlar.",
+  "permissions": ["debugger", "tabs", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Bu sekmeye enjekte et"
+  }
+}

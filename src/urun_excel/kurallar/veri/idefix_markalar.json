@@ -1,0 +1,116 @@
+{
+ "_meta": {
+  "uretim": "15.10.2026",
+  "kaynak": "skill references/idefix_brand_ids.json (13.07.2026) + 64 şablonun 'Markalar' sayfası (ID'ler her şablonda mevcut ve aynı adla) + canlı katalog 22.07.2026",
+  "durumlar": {
+   "dogrulandi": "ID doğrulandı ve yeni-şema (CH kodlu) listelemelerde ya da referansta kullanıldı -> 0.95",
+   "canli": "ID şablonda var, canlıda başka (CLH kodlu) ürünlerde kullanılıyor; MASTER'da doğrudan karşılığı yok -> 0.85 (onay)",
+   "belirsiz": "birden çok olası ID var; kullanıcı kararı olmadan None"
+  },
+  "uyari": "Aynı marka adı Markalar sayfasında birden çok ID'de olabilir (4317 ad); ID'yi ada göre aramak yerine bu tabloyu kullan."
+ },
+ "markalar": {
+  "TOMAX": {
+   "id": "20041022",
+   "ad": "Tomax",
+   "durum": "dogrulandi",
+   "takma": [],
+   "aciklama": "TOMAX -> Tomax 20041022 (Markalar sayfasında tek kayıt; canlıda 1433 ürün, 4'ü CH kodlu)"
+  },
+  "İZELTAŞ": {
+   "id": "20022683",
+   "ad": "İzeltaş",
+   "durum": "dogrulandi",
+   "takma": [],
+   "aciklama": "İZELTAŞ -> İzeltaş 20022683 (canlıda 2998 ürün, 1319'u CH kodlu)"
+  },
+  "CERPA": {
+   "id": "20054453",
+   "ad": "CER-PA NORM",
+   "durum": "dogrulandi",
+   "takma": [
+    "CER-PA NORM"
+   ],
+   "aciklama": "CERPA -> CER-PA NORM 20054453 (canlıda 41 CH kodlu ürün bu ID ile açıldı); aynı üreticinin 'Çerpa' 20054486 kaydı da var (165 eski CLH ürün)",
+   "adaylar": [
+    {
+     "id": "20054486",
+     "ad": "Çerpa"
+    }
+   ]
+  },
+  "FISCO": {
+   "id": "20017440",
+   "ad": "Fisco",
+   "durum": "dogrulandi",
+   "takma": [],
+   "aciklama": "FISCO -> Fisco 20017440 (Markalar sayfasında tek kayıt; canlıda 18 ürün)"
+  },
+  "KARBOSAN": {
+   "id": "20023715",
+   "ad": "Karbosan",
+   "durum": "dogrulandi",
+   "takma": [],
+   "aciklama": "KARBOSAN -> Karbosan 20023715 (Markalar sayfasında tek kayıt; canlıda henüz ürün yok)"
+  },
+  "MTE": {
+   "id": "20029770",
+   "ad": "MTE",
+   "durum": "dogrulandi",
+   "takma": [
+    "M.T.E."
+   ],
+   "aciklama": "MTE -> MTE 20029770 (Markalar sayfasında tek kayıt; canlıda henüz ürün yok)"
+  },
+  "ESAŞ": {
+   "id": "20015746",
+   "ad": "ESAŞ",
+   "durum": "belirsiz",
+   "takma": [],
+   "aciklama": "ESAŞ belirsiz: 'ESAŞ' 20015746 (skill kaydı) ile 'Esaş Eğe' 20096260 ayrı marka kayıtları; canlıda 116 ürün 'Esaş Eğe' altında (CLH), hiç CH kodlu ESAŞ ürünü yok -> kullanıcı kalıcı karar vermeli",
+   "adaylar": [
+    {
+     "id": "20096260",
+     "ad": "Esaş Eğe"
+    },
+    {
+     "id": "20015746",
+     "ad": "ESAŞ"
+    }
+   ]
+  },
+  "ESAŞ EĞE": {
+   "id": "20096260",
+   "ad": "Esaş Eğe",
+   "durum": "canli",
+   "takma": [],
+   "aciklama": "Esaş Eğe 20096260 (canlıda 116 ürün bu markayla listeli)"
+  },
+  "ELTA": {
+   "id": "20014946",
+   "ad": "Elta",
+   "durum": "canli",
+   "takma": [],
+   "aciklama": "Elta 20014946 (canlıda 196 ürün; İzeltaş'ın alt hattı olabilir -> marka onayı önerilir)"
+  }
+ },
+ "id_yok": {
+  "diger": {
+   "aciklama": "'DİĞER' bir marka değil (MASTER'da 4 ürün): gerçek marka seçilmeli ya da ürün atlanmalı",
+   "adaylar": []
+  },
+  "izeltaselta": {
+   "aciklama": "'İzeltaş Elta' tek kayıt değil: Elta 20014946 (canlıda 196 ürün) mı, İzeltaş 20022683 mü? Kullanıcı seçmeli",
+   "adaylar": [
+    {
+     "id": "20014946",
+     "ad": "Elta"
+    },
+    {
+     "id": "20022683",
+     "ad": "İzeltaş"
+    }
+   ]
+  }
+ }
+}

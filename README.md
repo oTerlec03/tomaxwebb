@@ -1,68 +1,54 @@
 # TomaxWebb
 
-Two standalone Python modules extracted from Kokpit, a marketplace operations application in Türkiye. One interprets package sizes in Turkish product titles. The other compares shipping measurements across marketplaces using order records.
+**Kokpit** is a Python application for teams selling across Turkish marketplaces. It brings orders, invoices, catalog updates and campaign decisions into one Turkish-language dashboard.
 
-The modules run offline with the Python standard library. This repository contains the two utilities and their tests. The full Kokpit application, seller integrations, business data and production configuration stay private.
+The integrations cover Trendyol, Hepsiburada, N11, Pazarama, İdefix, Koçtaş and PTTAVM. Each channel has its own combination of APIs, Excel templates and seller-panel workflows.
 
-## Quick start
+## Explore the application
 
-Use Python 3.10 or later. From a terminal, run
+| Workflow | Start here |
+| --- | --- |
+| Review orders, invoices and shipping labels | [HTTP server](src/kokpit_server.py) · [Dashboard](design/dark.html) · [Azure theme](design/azure.html) |
+| Match stock codes and prepare listing files | [Master catalog](src/sql_master.py) · [Excel templates](src/urun_excel/) · [Upload tools](scripts/) |
+| Calculate prices and synchronize stock | [Cost calculation](src/cost_engine.py) · [Channel updates](src/pazaryeri_fiyat_stok_motoru.py) |
+| Evaluate campaigns and coupons | [Campaign engine](src/donem_motor.py) · [Trendyol](src/ty_netto_net.py) · [Hepsiburada](src/hb_netto_servis.py) · [N11](src/n11_sepet_netto.py) |
+| Compare shipping volumes and review listings | [Shipment observations](src/desi_gozlem.py) · [Brand monitoring](src/ty_ipr_surekli.py) |
+
+## Run the offline tests
+
+Use Python 3.12 from the repository root. The tests use synthetic inputs and the standard library. They do not require a seller account.
 
 ```sh
-git clone https://github.com/oTerlec03/tomaxwebb.git
-cd tomaxwebb
 python -m unittest discover -s tests -v
 ```
 
-Run the following examples from the repository root.
-
-## Package sizes · Paket içi adet
-
-A warehouse counts individual items, while a listing may sell packs. For a five-piece pack, 23 individual items cover four complete packs.
+A listing can represent several physical units. For example, the following title describes a pack of five drill bits. The diameter is a measurement and the pack count determines how many units leave inventory.
 
 ```python
-from tomaxwebb.paket import paket_fiyat, paket_stok
+from tomaxwebb.paket import paket_stok
 
-title = "Vida (5 Adet)"
-assert paket_fiyat(title) == 5
-assert 23 // (paket_stok(title) or 1) == 4
+assert paket_stok("HSS Matkap Ucu 6.7 mm (5 Adet)") == 5
 ```
 
-| Product title | Price multiplier | Stock divisor |
-| --- | ---: | ---: |
-| Vida (5 Adet) | 5 | 5 |
-| Vida 5’li | 1 | 5 |
-| Kablo (10 m) | 10 | 10 |
-| Şerit metre (5 m) | 1 | None |
+## Configure a local installation
 
-An apostrophe suffix is only a stock hint. A parenthesized quantity can also affect price. Pass the source catalog title as `sql_ad` to avoid multiplying a roll price twice when it already includes the same length. The stock divisor is limited to 2 through 1000. Validate unusual or ambiguous titles before using the result in a listing.
+Use a dedicated Windows environment for the full application. Some tools depend on Windows, Chrome and a SQL Server ODBC driver. Start with empty local directories and create a dashboard account before starting the server.
 
-## Shipment comparisons · Desi uyuşmazlıkları
-
-In Türkiye, carriers use *desi* as a measure of shipping volume. The report compares the latest valid order measurement for each marketplace. It skips items with fewer than two channels. All identifiers below are synthetic.
-
-```python
-from tomaxwebb.desi_gozlem import rapor
-
-orders = {
-    "DEMO-A": {"desiler": [{"no": "HB-ONE", "desi": 1, "ts": 10}]},
-    "DEMO-B": {"desiler": [{"no": "N11-TWO", "desi": 2, "ts": 20}]},
-}
-
-def resolve(channel, barcode):
-    items = {("hb", "DEMO-A"): "ITEM-1", ("n11", "DEMO-B"): "ITEM-1"}
-    return items.get((channel, barcode), False)
-
-report = rapor(orders, resolve)
-assert report["cakisan_adet"] == 1
-assert report["cakisan"][0]["pzler"] == {"hb": 1.0, "n11": 2.0}
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+New-Item -ItemType Directory -Force config,data
+.\.venv\Scripts\python.exe scripts/kullanici.py ekle operator
+.\.venv\Scripts\python.exe -m src.kokpit_server
 ```
 
-- Use a nonempty item ID to group different barcodes. Return `None` to group by barcode or `False` to exclude an uncertain match.
-- Supply `ts` as a Unix timestamp in seconds. When timestamps tie, the last observation in the input wins.
-- Prefix order numbers with the channel code, such as `HB-` or `N11-`. For numeric order numbers, set `pz` explicitly. The default is `TY`.
-- A difference flags an item for review. Packaging, quantity or shipping arrangements can explain a difference. Compare equivalent shipments before drawing conclusions.
+Open [Kokpit on localhost](http://127.0.0.1:8901/). The interface defaults to loopback. Keep it private. The server starts background workers and configured integrations can change real listings, prices and orders. Use separate test accounts and review channel settings before connecting a store.
 
-## Tests and contributions
+### Deployment inputs
 
-The test suite uses synthetic orders and product labels. To report an edge case, include a minimal example, the observed result and the expected result. Please keep customer data, order identifiers and credentials out of issues and test fixtures.
+- **Catalog and costs** use a private MASTER workbook, ERP connection and store-specific pricing rules. Supply your own catalog, rates and SQL settings.
+- **Seller integrations** require your own API credentials or an authorized local browser session. Review the [configuration paths](src/config.py) before enabling a channel.
+- **Labels and invoices** require local templates, fonts and a publishing destination. Configure `KOKPIT_INVOICE_PATH` and `KOKPIT_INVOICE_BASE_URL` for HTTPS invoice delivery.
+- **Brand monitoring** stays inactive without the local review archive. Model weights, review records and customer data are excluded.
+
+Keep private settings in `config/` and runtime files in `data/`. Neither directory belongs in version control.
